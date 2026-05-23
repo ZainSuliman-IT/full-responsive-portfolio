@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+:root {
+  --background: #121212;
+  --cardBg: #1E1E1E;
+  --mainClr: #E46400;
+  --textClr1: #DFDFDF;
+  --textClr2: #959595;
+  --textClr3: #575757;
+
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-cardBg: var(--cardBg);
+  --color-textClr1: var(--textClr1);
+  --color-textClr2: var(--textClr2);
+  --color-textClr3: var(--textClr3);
+  --color-mainClr: var(--mainClr);
+}
+
+body {
+  background: var(--background);
+  color: var(--textClr1);
+}
